@@ -3,7 +3,7 @@ name: intel-app
 on:
   workflow_dispatch:
   push:
-    branches: [experimental/macos-intel-strata]
+    branches: [mac-intel-cuda]
     paths: [app/**, .github/workflows/intel-app.yml]
 permissions:
   contents: read
