@@ -1,3 +1,7 @@
-Motor `strata` (paquete con `instalar.command`) y app de escritorio (`intel-app.tar.gz`, se instala con `tools/install_app.sh PREBUILT=intel-app.tar.gz`). Código: rama `mac-intel-cuda-64056e7d`.
+Motor `strata` y app de escritorio. Código: rama `mac-intel-cuda-64056e7d`.
 
-Para Mac Intel con GPU NVIDIA RTX 50 y el driver [xnu-nvg](https://github.com/TheFormidable/xnu-nvg). **Versión previa: compilada en CI, sin probar en la tarjeta.** No lleva bibliotecas de NVIDIA: el instalador las descarga de NVIDIA.
+Para Mac Intel (macOS 15, AVX2) con GPU NVIDIA RTX 50 y el driver [xnu-nvg](https://github.com/TheFormidable/xnu-nvg), experimental. **Versión previa**, probada solo en una RTX 5050 de 8 GB. No lleva bibliotecas de NVIDIA ni modelos: el instalador descarga las bibliotecas de NVIDIA.
+
+**Probado:** el paquete del motor genera texto (Qwen4-35B, 43 a 45 t/s).
+
+**No verificado:** la app `intel-app.tar.gz` (su instalación y la generación de texto desde ella) y la instalación desde cero.
